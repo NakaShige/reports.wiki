@@ -1,5 +1,10 @@
 # Electron を実行するための準備
 
+## 必要なライブラリのインストール
+
+npm install ・・・package.json が存在すれば自動で環境が構築される  
+bower install ・・・bower.json が存在すれば自動で環境が構築される  
+
 ## 参考
 
 * [npm とか bower とか一体何なんだよ！Javascript 界隈の文脈を理解しよう](http://qiita.com/megane42/items/2ab6ffd866c3f2fda066)
