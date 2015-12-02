@@ -2,6 +2,8 @@
 
 ## 参考
 
+* [npm とか bower とか一体何なんだよ！Javascript 界隈の文脈を理解しよう](http://qiita.com/megane42/items/2ab6ffd866c3f2fda066)
+
 * [Eletronでデスクトップウィジェットを作るまで](http://qiita.com/SallyAcolyte/items/94ed26ab62b8b32b1b2c)
 
 * [30分で出来る、JavaScript (Electron) でデスクトップアプリを作って配布するまで](http://qiita.com/nyanchu/items/15d514d9b9f87e5c0a29)
