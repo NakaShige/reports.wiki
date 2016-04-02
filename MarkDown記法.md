@@ -6,7 +6,11 @@ Markdownの記法の多くは、電子メールにおいてプレーンテキス
 
 [参考URL : Kojika17 文章作成やメモ書きにも便利、Markdown記法](http://kojika17.com/2013/01/starting-markdown.html)
 
-# 記入例（リンク）
+## 記入例（改行）
+文末に半角スペースを２個挿入すると  
+このように改行できる  
+
+## 記入例（リンク）
 I get 10 times more traffic from [Google] [1] than from
 [Yahoo] [2] or [MSN] [3].
 
